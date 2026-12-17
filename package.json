@@ -1,0 +1,44 @@
+{
+  "name": "browser-cli-for-agents",
+  "version": "0.1.0",
+  "description": "Open-source browser automation CLI for AI coding agents: indexed state, click, input, upload and handoff over CDP. Zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "bca": "dist/bca.mjs",
+    "browser-cli-for-agents": "dist/bca.mjs"
+  },
+  "files": [
+    "dist",
+    "skill",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "@types/ws": "8.18.1",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2",
+    "ws": "8.23.2"
+  },
+  "keywords": [
+    "browser-automation",
+    "cdp",
+    "ai-agents",
+    "claude-code",
+    "chrome-devtools-protocol",
+    "agent-skills"
+  ]
+}
